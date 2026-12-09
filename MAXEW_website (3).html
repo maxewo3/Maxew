@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#242424">
+<title>MAXEW — Private Business</title>
+<style>
+:root{--bg:#242424;--panel:#303030;--gold:#d2b16f;--silver:#d9d9d9;--red:#8f343b;--ink:#f5f1e8;--muted:#c0bdb6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,88%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(36,36,36,.96);border-bottom:1px solid #514632;backdrop-filter:blur(10px)}
+nav{min-height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 27px Georgia,serif;letter-spacing:7px;color:var(--gold)}
+nav .links{display:flex;gap:26px;font-size:11px;letter-spacing:2px;color:#eee}.links a:hover{color:var(--gold)}
+.hero{min-height:76vh;display:flex;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 40%,#65503a 0%,#39332d 28%,#242424 68%)}
+.hero:after{content:"M";position:absolute;right:8%;top:-8%;font:700 440px Georgia,serif;color:rgba(217,217,217,.055)}
+.hero .wrap{position:relative;z-index:1;padding:90px 0}.eyebrow{font-size:11px;letter-spacing:4px;color:var(--gold);text-transform:uppercase}
+h1{font:normal clamp(58px,10vw,105px)/.98 Georgia,serif;letter-spacing:2px;margin:20px 0}h1 span{color:var(--gold)}
+.lead{max-width:570px;color:#e0dcd4;font-size:17px}.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 22px;border:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:2px;text-transform:uppercase}.btn.secondary{border-color:var(--silver);color:var(--silver)}.btn:hover{background:var(--gold);color:#222}
+section{padding:76px 0}.title{font:normal clamp(34px,5vw,48px) Georgia,serif;margin:8px 0 14px}.muted{max-width:700px;color:var(--muted)}.rule{height:2px;width:62px;background:linear-gradient(90deg,var(--gold),var(--red));margin:20px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:linear-gradient(145deg,#3a3a3a,#2a2a2a);border:1px solid #66583f;padding:25px;min-height:190px;border-radius:3px}.num{font:24px Georgia,serif;color:var(--gold)}.card h3{font:23px Georgia,serif;margin:14px 0 6px}.card p{font-size:14px;color:var(--muted)}
+.about{background:#303030;border-block:1px solid #514632}.contact{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}.formbox{background:#303030;border:1px solid #66583f;padding:25px;border-radius:3px}
+label{display:block;font-size:12px;color:var(--silver)}input,textarea{width:100%;margin:7px 0 14px;padding:13px;background:#252525;border:1px solid #666;color:white;font:14px Arial}textarea{min-height:105px;resize:vertical}button{background:transparent;border:1px solid var(--gold);padding:13px 22px;color:var(--gold);letter-spacing:2px;text-transform:uppercase;cursor:pointer}.note{font-size:12px;color:#aaa}
+footer{border-top:1px solid #514632;padding:24px 0;color:#aaa;font-size:12px}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:700px){nav .links{gap:11px;font-size:9px}.brand{font-size:22px}.hero{min-height:70vh}.hero:after{font-size:250px;right:-5%;top:18%}.cards,.contact{grid-template-columns:1fr}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#home">MAXEW</a><div class="links"><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="eyebrow">PRIVATE BUSINESS • EST. 2026</div><h1>QUIET<br><span>POWER.</span></h1><p class="lead">A distinctive private-business identity shaped by ambition, trust and confident execution. Welcome to MAXEW.</p><div class="buttons"><a class="btn" href="#about">Discover MAXEW</a><a class="btn secondary" href="#contact">Private Enquiry</a></div></div></section>
+<section id="about"><div class="wrap"><div class="eyebrow">THE MAXEW STANDARD</div><h2 class="title">Presence without noise.</h2><div class="rule"></div><p class="muted">MAXEW is a modern private-business brand with a discreet, confident and premium character. We value clear commitments, dependable work and long-term relationships.</p></div></section>
+<section id="services"><div class="wrap"><div class="eyebrow">OUR FOCUS</div><h2 class="title">Built on ambition.</h2><p class="muted">These are sample service categories. Replace them with the real services MAXEW will offer before publishing.</p><div class="cards">
+<article class="card"><div class="num">01</div><h3>Business Solutions</h3><p>Practical support for planning, ideas and business growth.</p></article>
+<article class="card"><div class="num">02</div><h3>Digital Presence</h3><p>A strong online identity and a professional first impression.</p></article>
+<article class="card"><div class="num">03</div><h3>Private Enquiries</h3><p>A direct channel for genuine questions and business opportunities.</p></article>
+</div></div></section>
+<section class="about" id="contact"><div class="wrap contact"><div><div class="eyebrow">GET IN TOUCH</div><h2 class="title">Make your move.</h2><div class="rule"></div><p class="muted">Have a question or business proposal? Send an enquiry to start a conversation with MAXEW.</p></div><div class="formbox"><form onsubmit="event.preventDefault();alert('This is a preview form only. Add your real email or WhatsApp contact before publishing.');"><label for="name">YOUR NAME</label><input id="name" placeholder="Enter your name" required><label for="contactinfo">EMAIL OR PHONE</label><input id="contactinfo" placeholder="How can we contact you?" required><label for="message">MESSAGE</label><textarea id="message" placeholder="Write your enquiry"></textarea><button type="submit">Send Enquiry</button></form><p class="note">Preview only — this form is not connected to an inbox yet.</p></div></div></section>
+</main>
+<footer><div class="wrap"><span class="brand">MAXEW</span><span>© 2026 MAXEW. All rights reserved.</span><span>PRIVATE BUSINESS</span></div></footer>
+</body></html>
